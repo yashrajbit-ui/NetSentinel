@@ -132,6 +132,16 @@ python dashboard/app.py
 
 Open `http://127.0.0.1:5000` in your browser. Select **Load demo** or upload your own authorized PCAP capture.
 
+## Deploy to Render
+
+The root `Dockerfile` builds the C++ analyzer, installs the Flask and Gunicorn requirements, and serves the dashboard on `0.0.0.0` using Render's `PORT` environment variable. The root `render.yaml` describes a Docker-backed Render Web Service.
+
+1. Push the complete project, including `src/`, `include/`, `dashboard/`, `CMakeLists.txt`, `Dockerfile`, and `render.yaml`, to the GitHub branch you want to deploy.
+2. In Render, create a **Web Service** from that repository and select the branch containing the Dockerfile. Render detects the Docker runtime from the repository configuration.
+3. Deploy the service and open its Render URL.
+
+Local file uploads are held temporarily during analysis and deleted afterward. The bundled demo capture is part of the image; files or generated data written to a Render instance's local filesystem are not guaranteed to persist across deploys or restarts.
+
 ## 4. Dashboard workflow
 
 1. Build the C++ analyzers.
@@ -191,36 +201,12 @@ Analyze only captures you own or are explicitly authorized to inspect. PCAPs may
 
 ## Attribution and project ownership
 
-## Attribution
+NetSentinel is an extended and reworked version of an existing Packet Analyzer codebase. Review the original repository's licence and attribution requirements before publishing or distributing derivative source. Preserve all required notices. In your portfolio, accurately identify the original foundation and describe the features you personally implemented, tested, and can explain. Do not claim inherited modules as entirely original work.
 
-NetSentinel is an independently developed and customized network traffic analysis project based on an existing Packet Analyzer codebase.
+## Portfolio checklist
 
-The original project served as the foundation for further development, restructuring, feature enhancements, and integration into a web-based network analytics platform.
-
-All original components remain subject to their respective authors' ownership and applicable licensing terms. Credit is given to the original project author(s) for the foundational implementation.
-
-Additional functionality, modifications, documentation, dashboard integration, and deployment work are attributed to the NetSentinel project maintainer.
-
-**Original Project:** Packet Analyzer  
-**Enhanced Project:** NetSentinel
-
-
-## Project Ownership & Contributions
-
-**Project:** NetSentinel — Intelligent Network Traffic Analysis & Security Dashboard
-
-**Project Maintainer:** Yash Raj Kumar
-
-I am responsible for the development and maintenance of the NetSentinel project, including:
-
-- Project restructuring and customization.
-- C++ packet analysis engine enhancements.
-- Flask-based web dashboard integration.
-- Network traffic analytics and visualization.
-- PCAP upload and analysis workflow.
-- CSV reporting functionality.
-- Documentation, testing, and deployment configuration.
-
-The project incorporates an existing open-source codebase as its foundation. Original contributions are acknowledged, and ownership of third-party components remains with their respective authors.
-
-NetSentinel represents my independent development and engineering work built upon that foundation.
+- Add your name and contact details to the README.
+- Verify and document the original licence and attribution requirements.
+- Add screenshots of the dashboard using a non-sensitive capture.
+- Explain the PCAP parsing, protocol classification, flow aggregation, and dashboard pipeline in your own words.
+- Record reproducible test results and performance measurements.
