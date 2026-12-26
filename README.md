@@ -191,12 +191,36 @@ Analyze only captures you own or are explicitly authorized to inspect. PCAPs may
 
 ## Attribution and project ownership
 
-NetSentinel is an extended and reworked version of an existing Packet Analyzer codebase. Review the original repository's licence and attribution requirements before publishing or distributing derivative source. Preserve all required notices. In your portfolio, accurately identify the original foundation and describe the features you personally implemented, tested, and can explain. Do not claim inherited modules as entirely original work.
+## Attribution
 
-## Portfolio checklist
+NetSentinel is an independently developed and customized network traffic analysis project based on an existing Packet Analyzer codebase.
 
-- Add your name and contact details to the README.
-- Verify and document the original licence and attribution requirements.
-- Add screenshots of the dashboard using a non-sensitive capture.
-- Explain the PCAP parsing, protocol classification, flow aggregation, and dashboard pipeline in your own words.
-- Record reproducible test results and performance measurements.
+The original project served as the foundation for further development, restructuring, feature enhancements, and integration into a web-based network analytics platform.
+
+All original components remain subject to their respective authors' ownership and applicable licensing terms. Credit is given to the original project author(s) for the foundational implementation.
+
+Additional functionality, modifications, documentation, dashboard integration, and deployment work are attributed to the NetSentinel project maintainer.
+
+**Original Project:** Packet Analyzer  
+**Enhanced Project:** NetSentinel
+
+
+## Project Ownership & Contributions
+
+**Project:** NetSentinel — Intelligent Network Traffic Analysis & Security Dashboard
+
+**Project Maintainer:** Yash Raj Kumar
+
+I am responsible for the development and maintenance of the NetSentinel project, including:
+
+- Project restructuring and customization.
+- C++ packet analysis engine enhancements.
+- Flask-based web dashboard integration.
+- Network traffic analytics and visualization.
+- PCAP upload and analysis workflow.
+- CSV reporting functionality.
+- Documentation, testing, and deployment configuration.
+
+The project incorporates an existing open-source codebase as its foundation. Original contributions are acknowledged, and ownership of third-party components remains with their respective authors.
+
+NetSentinel represents my independent development and engineering work built upon that foundation.
